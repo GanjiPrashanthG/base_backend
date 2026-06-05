@@ -41,7 +41,7 @@
   },
   "optionalDependencies": {
     "@scalar/express-api-reference": "^0.9.16",
-    "@sentry/profiling-node": "^10.53.1"
+    "@sentry/profiling-node": "^10.56.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
